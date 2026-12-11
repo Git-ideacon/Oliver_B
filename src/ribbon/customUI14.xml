@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Ideacon Tools - Ribbon-Definition
+  Alle Buttons rufen das VBA-Makro Ribbon_OnAction (modRibbon.bas) auf.
+  Symbole: eingebaute Office-Icons (imageMso); eigene Icons folgen später.
+-->
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="Ribbon_OnLoad">
+  <ribbon>
+    <tabs>
+      <tab id="tabIdeacon" label="Ideacon">
+
+        <!-- AUSRICHTEN: Referenz = zuletzt markiertes Objekt -->
+        <group id="grpAlign" label="Ausrichten">
+          <button id="btnAlignLeft" imageMso="ObjectsAlignLeft" showLabel="false" label="Links"
+                  screentip="Links ausrichten" supertip="Richtet alle markierten Objekte an der linken Kante des ZULETZT markierten Objekts aus."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnAlignCenter" imageMso="ObjectsAlignCenterHorizontal" showLabel="false" label="Zentriert"
+                  screentip="Horizontal zentrieren" supertip="Zentriert alle markierten Objekte horizontal am ZULETZT markierten Objekt."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnAlignRight" imageMso="ObjectsAlignRight" showLabel="false" label="Rechts"
+                  screentip="Rechts ausrichten" supertip="Richtet alle markierten Objekte an der rechten Kante des ZULETZT markierten Objekts aus."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnAlignTop" imageMso="ObjectsAlignTop" showLabel="false" label="Oben"
+                  screentip="Oben ausrichten" supertip="Richtet alle markierten Objekte an der Oberkante des ZULETZT markierten Objekts aus."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnAlignMiddle" imageMso="ObjectsAlignMiddleVertical" showLabel="false" label="Mitte"
+                  screentip="Vertikal zentrieren" supertip="Zentriert alle markierten Objekte vertikal am ZULETZT markierten Objekt."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnAlignBottom" imageMso="ObjectsAlignBottom" showLabel="false" label="Unten"
+                  screentip="Unten ausrichten" supertip="Richtet alle markierten Objekte an der Unterkante des ZULETZT markierten Objekts aus."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <!-- GRÖSSE -->
+        <group id="grpSize" label="Größe">
+          <button id="btnSameHeight" imageMso="SizeToTallest" showLabel="false" label="Gleiche Höhe"
+                  screentip="Gleiche Höhe" supertip="Übernimmt die Höhe des ZULETZT markierten Objekts. Bilder mit gesperrtem Seitenverhältnis werden nicht verzerrt."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSameWidth" imageMso="SizeToWidest" showLabel="false" label="Gleiche Breite"
+                  screentip="Gleiche Breite" supertip="Übernimmt die Breite des ZULETZT markierten Objekts. Bilder mit gesperrtem Seitenverhältnis werden nicht verzerrt."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSameSize" imageMso="SizeToFit" showLabel="false" label="Gleiche Größe"
+                  screentip="Gleiche Größe" supertip="Übernimmt Breite UND Höhe des ZULETZT markierten Objekts. Achtung: verzerrt Bilder."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnWidthAsHeight" imageMso="ShapeWidth" showLabel="false" label="Breite = Höhe"
+                  screentip="Breite = Höhe" supertip="Setzt bei jedem markierten Objekt die Breite auf seine eigene Höhe (z.B. für Quadrate/Kreise)."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnHeightAsWidth" imageMso="ShapeHeight" showLabel="false" label="Höhe = Breite"
+                  screentip="Höhe = Breite" supertip="Setzt bei jedem markierten Objekt die Höhe auf seine eigene Breite."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <!-- STRECKEN -->
+        <group id="grpStretch" label="Strecken">
+          <button id="btnStretchLeft" imageMso="FillLeft" showLabel="false" label="Nach links strecken"
+                  screentip="Nach links strecken" supertip="Zieht die linke Kante aller Objekte bis zur linken Kante des ZULETZT markierten Objekts."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStretchRight" imageMso="FillRight" showLabel="false" label="Nach rechts strecken"
+                  screentip="Nach rechts strecken" supertip="Zieht die rechte Kante aller Objekte bis zur rechten Kante des ZULETZT markierten Objekts."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStretchTop" imageMso="FillUp" showLabel="false" label="Nach oben strecken"
+                  screentip="Nach oben strecken" supertip="Zieht die Oberkante aller Objekte bis zur Oberkante des ZULETZT markierten Objekts."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStretchBottom" imageMso="FillDown" showLabel="false" label="Nach unten strecken"
+                  screentip="Nach unten strecken" supertip="Zieht die Unterkante aller Objekte bis zur Unterkante des ZULETZT markierten Objekts."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <!-- POSITION -->
+        <group id="grpPosition" label="Position">
+          <button id="btnStapleDown" imageMso="OutlineMoveDown" showLabel="false" label="Anheften unten"
+                  screentip="Anheften nach unten" supertip="Setzt die Objekte in Markierungsreihenfolge lückenlos untereinander. Das zuerst markierte bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStapleUp" imageMso="OutlineMoveUp" showLabel="false" label="Anheften oben"
+                  screentip="Anheften nach oben" supertip="Setzt die Objekte in Markierungsreihenfolge lückenlos übereinander. Das zuerst markierte bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStapleRight" imageMso="OutlineDemote" showLabel="false" label="Anheften rechts"
+                  screentip="Anheften nach rechts" supertip="Setzt die Objekte in Markierungsreihenfolge lückenlos nebeneinander nach rechts. Das zuerst markierte bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnStapleLeft" imageMso="OutlinePromote" showLabel="false" label="Anheften links"
+                  screentip="Anheften nach links" supertip="Setzt die Objekte in Markierungsreihenfolge lückenlos nebeneinander nach links. Das zuerst markierte bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSwapCorner" imageMso="ChartSwitchRowColumn" showLabel="false" label="Tauschen (Ecke)"
+                  screentip="Positionen tauschen (Ecke)" supertip="Vertauscht die Positionen von genau zwei Objekten bezogen auf die linke obere Ecke."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSwapCenter" imageMso="ObjectRotateFree" showLabel="false" label="Tauschen (Mitte)"
+                  screentip="Positionen tauschen (Mitte)" supertip="Vertauscht die Positionen von genau zwei Objekten bezogen auf den Mittelpunkt."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnClone" imageMso="Copy" showLabel="false" label="Klonen"
+                  screentip="Klonen" supertip="Erzeugt eine exakte Kopie an derselben Position. Die Kopie liegt obenauf und ist danach markiert."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <!-- ABSTAND -->
+        <group id="grpSpacing" label="Abstand">
+          <editBox id="edtGap" label="mm" sizeString="00,00"
+                   screentip="Abstand in mm" supertip="Abstand für 'Gleiche Abstände'. Komma oder Punkt als Dezimaltrenner."
+                   getText="Ribbon_GetGapText" onChange="Ribbon_OnGapChange"/>
+          <button id="btnDistributeH" imageMso="AlignDistributeHorizontally" label="Horizontal"
+                  screentip="Gleiche Abstände horizontal" supertip="Ordnet die Objekte von links nach rechts und setzt zwischen allen exakt den eingestellten Abstand. Das linke Objekt bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnDistributeV" imageMso="AlignDistributeVertically" label="Vertikal"
+                  screentip="Gleiche Abstände vertikal" supertip="Ordnet die Objekte von oben nach unten und setzt zwischen allen exakt den eingestellten Abstand. Das obere Objekt bleibt stehen."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <!-- AUSWÄHLEN -->
+        <group id="grpSelect" label="Auswählen">
+          <button id="btnSelectSameType" imageMso="ObjectsSelect" showLabel="false" label="Gleicher Typ"
+                  screentip="Gleichen Typ auswählen" supertip="Markiert alle Objekte der Folie vom gleichen Typ wie das markierte (z.B. alle Rechtecke)."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSelectSameColor" imageMso="ShapeFillColorPicker" showLabel="false" label="Gleiche Farbe"
+                  screentip="Gleiche Füllfarbe auswählen" supertip="Markiert alle Objekte der Folie mit derselben Füllfarbe wie das markierte."
+                  onAction="Ribbon_OnAction"/>
+          <button id="btnSelectTextBoxes" imageMso="TextBoxInsert" showLabel="false" label="Alle Textfelder"
+                  screentip="Alle Textfelder auswählen" supertip="Markiert alle Textfelder der Folie (ohne Platzhalter)."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+        <group id="grpInfo" label="Info">
+          <button id="btnInfo" imageMso="Info" size="large" label="Version"
+                  screentip="Ideacon Tools" supertip="Version und Hinweise zur Bedienung."
+                  onAction="Ribbon_OnAction"/>
+        </group>
+
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
